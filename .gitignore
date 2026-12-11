@@ -1,0 +1,15 @@
+# build tooling + raw material — not part of the profile
+fonts/
+.tools/
+__pycache__/
+build_*.py
+preview.html
+_*
+!assets/divider.png
+
+# unused raw assets (avatar upload + repo social preview are set in GitHub settings)
+assets/avatar.png
+assets/portrait.png
+assets/avatar-512.png
+assets/social-preview.png
+assets/stats.png
