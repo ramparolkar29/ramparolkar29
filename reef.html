@@ -82,7 +82,7 @@
   .gauge .tick.minor{width:6px;opacity:.6}
   .gauge .lab{position:absolute;right:20px;transform:translateY(-50%);letter-spacing:.1em}
   .gauge .mark{position:absolute;right:-8px;width:22px;height:1px;background:#7cf9dd;box-shadow:0 0 14px #5ef7d8}
-  .gauge .mark::after{content:"22 M";position:absolute;right:24px;top:-5px;color:#9dfce6;letter-spacing:.14em;white-space:nowrap;text-shadow:0 0 10px rgba(94,247,216,.5)}
+  .gauge .mark::after{content:"25 M";position:absolute;right:24px;top:-5px;color:#9dfce6;letter-spacing:.14em;white-space:nowrap;text-shadow:0 0 10px rgba(94,247,216,.5)}
   .gauge .top-lab{position:absolute;right:20px;top:-20px;letter-spacing:.14em;opacity:.6;font-size:8px}
 
   .links{position:absolute;bottom:24px;right:30px;display:flex;gap:18px;pointer-events:auto}
@@ -118,7 +118,7 @@
   </div>
 
   <div class="hint" id="hint"><i></i> move the cursor — disturb the water</div>
-  <div class="bottom">22 contributions · one metre each · 5 repos · 6 stars</div>
+  <div class="bottom">25 contributions · one metre each · 5 repos · 6 stars</div>
 
   <div class="gauge" id="gauge"></div>
 
@@ -208,7 +208,7 @@
         html += `<div class="tick minor" style="top:${top}%"></div>`;
       }
     }
-    html += `<div class="mark" style="top:${(22 / 30) * 100}%"></div>`;
+    html += `<div class="mark" style="top:${(25 / 30) * 100}%"></div>`;
     g.innerHTML = html;
   })();
 
